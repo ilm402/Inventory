@@ -1,0 +1,34 @@
+[
+  {
+    "ProductID": 1,
+    "Name": "Laptop",
+    "Category": "Computers",
+    "Price": 900.00,
+    "Quantity": 10,
+    "Description": "15-inch business laptop"
+  },
+  {
+    "ProductID": 2,
+    "Name": "Mouse",
+    "Category": "Peripherals",
+    "Price": 25.00,
+    "Quantity": 50,
+    "Description": "Wireless optical mouse"
+  },
+  {
+    "ProductID": 3,
+    "Name": "Keyboard",
+    "Category": "Peripherals",
+    "Price": 50.00,
+    "Quantity": 30,
+    "Description": "Mechanical keyboard"
+  },
+  {
+    "ProductID": 4,
+    "Name": "Monitor",
+    "Category": "Displays",
+    "Price": 200.00,
+    "Quantity": 15,
+    "Description": "24-inch Full HD IPS monitor"
+  }
+]
